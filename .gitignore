@@ -1,0 +1,27 @@
+# IDE-specific files
+.idea/
+.idea-sandbox/
+.intellijPlatform/
+.kotlin/
+.run/
+
+# Build files
+build/
+
+# Gradle files
+.gradle/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# HTML files (likely documentation that can be regenerated)
+*.html
+*_files/
+
+# Temporary files
+*.tmp
+*.temp
